@@ -1,0 +1,5 @@
+Vehicle 1: [0, 0]  load=0 kg
+Vehicle 2: [0, 13, 12, 8, 11, 7, 0]  load=686 kg
+Vehicle 3: [0, 4, 2, 15, 9, 0]  load=479 kg
+Vehicle 4: [0, 1, 6, 3, 5, 10, 14, 0]  load=710 kg
+Unserved: []
